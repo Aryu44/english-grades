@@ -2,7 +2,7 @@ from . import grades
 
 import pytest
 
-@pytest.mark.parametrize(("grade", "words"), [("grade_2", "possess"), ("grade_pre2", "hello")])
+@pytest.mark.parametrize(("grade", "word"), [("grade_2", "possess"), ("grade_pre2", "hello")])
 def test_search(grade: str, word: str):
     if grade == "2q" or grade == "2級":
         data = grades.grade_2q
