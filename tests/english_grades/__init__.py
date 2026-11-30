@@ -1,4 +1,4 @@
-from .test_serach import search
+from .test_search import search
 from .test_list import list
 
 __all__ = ["search", "list"]
