@@ -1,6 +1,6 @@
 # 英検1級 でる順パス単相当 重要単語リスト
 
-def grade_1():
+def get_eiken_grade1_passtan_words():
     """英検1級 でる順パス単相当 重要単語リストを辞書（dict）形式で返す関数"""
     words = {
         "abate": "弱まる、和らぐ、〜を減らす",

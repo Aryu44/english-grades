@@ -1,6 +1,6 @@
 # 英検準1級 でる順パス単相当 重要単語リスト
 
-def grade_pre1():
+def get_eiken_pre1_passtan_words():
     """英検準1級 でる順パス単相当 重要単語リストを辞書（dict）形式で返す関数"""
     words = {
         "abolish": "〜を廃止する",
