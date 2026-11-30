@@ -1,5 +1,8 @@
 from . import grades
 
+import pytest
+
+@pytest.mark.parametrize("grade", ["grade_2", "grade_pre2"])
 def test_list(grade: str):
     if grade == "2q" or grade == "2級":
         data = grade.grade_2
