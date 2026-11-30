@@ -1,7 +1,11 @@
 from . import grades
 
 def list(grade: str):
-    if grade == "2q" or grade == "2級":
+    if grade == "1q" or grade == "1級":
+        data = grades.grade_1q
+    elif grade == "pre2q" or grade == "準2級":
+        data = grades.grade_pre1q
+    elif grade == "2q" or grade == "2級":
         data = grade.grade_2
     elif grade == "pre2q" or grade == "準2級":
         data = grade.grade_pre2
