@@ -1,6 +1,6 @@
 from . import grades
 
-def search(grade: str, word: str):
+def test_search(grade: str, word: str):
     if grade == "2q" or grade == "2級":
         data = grades.grade_2q
     elif grade == "pre2q" or grade == "準2級":

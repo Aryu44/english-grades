@@ -1,6 +1,6 @@
 from . import grades
 
-def list(grade: str):
+def test_list(grade: str):
     if grade == "2q" or grade == "2級":
         data = grade.grade_2
     elif grade == "pre2q" or grade == "準2級":

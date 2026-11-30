@@ -1,4 +1,4 @@
-def grade_2():
+def test_grade_2():
     words = {
         "require": "～を必要とする",
         "inform": "～に知らせる",

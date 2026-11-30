@@ -1,4 +1,4 @@
-def grade_pre2():
+def test_grade_pre2():
     words = {
         "protect": "～を守る、保護する",
         "decide": "～を決める、決心する",
