@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "english-grades"
+name = "english_grades"
 version = "0.1.0"
 description = "Sample Python module on GitHub"
 readme = "README.md"
