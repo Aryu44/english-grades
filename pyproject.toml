@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/english-grades"]
+packages = ["src/english_grades"]
 
 [project.optional-dependencies]
 test = [
